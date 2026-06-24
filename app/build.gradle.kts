@@ -4,9 +4,7 @@ plugins {
 
 android {
     namespace = "com.example.catatan"
-    compileSdk {
-        version = release(36)
-    }
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.catatan"
@@ -38,12 +36,17 @@ dependencies {
     implementation(libs.material)
     implementation(libs.activity)
     implementation(libs.constraintlayout)
+    implementation(libs.generativeai)
+    implementation("com.google.guava:guava:31.0.1-android")
 
 
     val room_version = "2.6.1"
     implementation("androidx.room:room-runtime:$room_version")
     annotationProcessor("androidx.room:room-compiler:$room_version")
 
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.google.code.gson:gson:2.10.1")
+    implementation("org.json:json:20240303")
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)

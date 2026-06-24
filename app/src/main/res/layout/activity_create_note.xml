@@ -107,4 +107,16 @@
         android:layout_marginTop="8dp"
         android:inputType="textMultiLine"/>
 
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/btn_mic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        android:src="@android:drawable/ic_btn_speak_now"
+        app:backgroundTint="#81D4FA"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:tint="#000000"
+        android:contentDescription="Suara ke Teks" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
