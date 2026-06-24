@@ -21,6 +21,19 @@ Aplikasi ini memungkinkan pengguna untuk menambah, mengedit, menghapus, dan meli
 
  Penyimpanan Lokal menggunakan Room Database
 
+ Fitur Smart Audio-to-Text adalah fitur berbasis Kecerdasan Buatan (AI) yang memungkinkan pengguna untuk mencatat hanya dengan menggunakan suara. Fitur ini dirancang khusus untuk mengurangi hambatan mengetik (frictionless note-taking), terutama saat pengguna sedang dalam keadaan terburu-buru, sedang menghadiri kuliah/rapat, atau mendapatkan ide secara spontan.
+
+# Cara Kerja Fitur (Alur Proses)
+
+# Input Suara (Audio Input):
+
+# Transkripsi Real-Time (Speech-to-Text): AI mengubah setiap kata yang diucapkan menjadi teks secara akurat.
+
+# Pembersihan Teks (Text Cleaning): AI secara otomatis menghapus filler words atau kata-kata jeda yang tidak penting (seperti "eee", "aaa", "hmmm", atau pengulangan kata yang tidak sengaja).
+
+# Pembuatan Ringkasan Otomatis (Auto-Summary): Setelah rekaman selesai, NLP akan menganalisis keseluruhan teks transkripsi, lalu menghasilkan ringkasan singkat dalam bentuk bullet points (poin-poin penting) di bagian akhir catatan.
+
+
 # 🛠️ Teknologi yang Digunakan
 
 Bahasa Pemrograman: Java
@@ -53,8 +66,9 @@ Intent
 # List Notes
 <img width="375" height="812" alt="ID (3)" src="https://github.com/user-attachments/assets/4a8dc48a-9405-4ef4-9786-806cb42e0aeb" />
 
-# Create Note
-<img width="375" height="812" alt="ID (4)" src="https://github.com/user-attachments/assets/1f5e7bf3-35a7-45d0-93d9-d30b5da1df41" />
+# Create Note & Audio-to-Text
+<img width="158" height="340" alt="image" src="https://github.com/user-attachments/assets/4ddb61e1-d3ff-41f4-8a29-064f5ddd482a" />
+
 
 
 
